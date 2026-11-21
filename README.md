@@ -1,5 +1,7 @@
 # Break-Even Calculator
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Fixed cost / (unit price - unit variable cost): how many units you must sell to cover all costs, plus the break-even revenue and the units needed for a target profit.
 
 ## Run
